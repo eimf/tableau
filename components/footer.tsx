@@ -75,6 +75,7 @@ export function Footer() {
 
         <div className="mt-12 pt-8 border-t border-gold-500/20 text-center text-sm text-gray-500">
           <p>
+            <a className="block py-2 underline" href="mailto:support@jot.rocks?subject=%5BTableau%20website%5D%20App%20support">Website support</a>
             © {new Date().getFullYear()} Tableau de Katia. All rights reserved.
           </p>
         </div>
